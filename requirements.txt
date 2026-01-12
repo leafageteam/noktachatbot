@@ -1,0 +1,7 @@
+aiogram
+google-genai
+sqlalchemy[asyncio]
+aiosqlite
+apscheduler
+python-dotenv
+pydantic-settings
